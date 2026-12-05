@@ -49,8 +49,12 @@ neural pass runs in a small Windows helper under Proton, and everything else is 
 ```bash
 git clone https://github.com/InfernalSyndicate/NeuralLinx.git
 cd NeuralLinx
-./setup.sh --install --desktop   # installs missing packages (pacman), builds the helper, adds a menu entry
+./setup.sh --install --desktop   # installs missing packages, builds the helper, adds a menu entry
 ```
+
+`setup.sh` maps package names for pacman, dnf, apt and zypper. On an immutable distro
+(SteamOS, Bazzite, ChimeraOS) run `bash scripts/distrobox-setup.sh` instead. Per-distro status
+and compositor notes: **[docs/DISTROS.md](docs/DISTROS.md)**.
 
 ### The NR runtime
 
