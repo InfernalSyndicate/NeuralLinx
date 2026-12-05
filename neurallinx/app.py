@@ -132,8 +132,8 @@ class Engine:
     def _loop(self):
         """Two frames in flight: while the helper runs NR on frame N (one shared-memory slot), this
         thread copies and estimates motion for frame N+1 (the other slot), then collects N."""
-        serial, frames, t_last, first_ok = 0, 0, time.time(), False
-        last_new = time.time()
+        serial, frames, t_last, first_ok = 0, 0, time.monotonic(), False
+        last_new = time.monotonic()
         reset_next = True
         slot = 0
         inflight = None                    # (seq, slot, w, h) of the frame the helper is working on
@@ -185,12 +185,12 @@ class Engine:
                     continue
                 # Watchdog: an overlay showing a frame that never updates is a frozen screen. Hide it;
                 # with it gone the compositor repaints again, frames return and it comes back.
-                if self.present.visible and time.time() - last_new > 1.5:
+                if self.present.visible and time.monotonic() - last_new > 1.5:
                     self.stalled = True
                     GLib.idle_add(self.present.hide)
                     self._say("No new frames from the capture for 1.5 s - overlay hidden until they return")
                 continue
-            last_new = time.time()
+            last_new = time.monotonic()
             if not self.enabled:
                 if inflight:
                     finish(inflight, show=False)
@@ -270,7 +270,7 @@ class Engine:
             inflight = (seq, slot, w, h)
             slot = (slot + 1) % self.shm.slots
 
-            now = time.time()
+            now = time.monotonic()
             if now - t_last >= 1.0 and last_msg is not None:
                 m = last_msg
                 span = now - t_last

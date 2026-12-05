@@ -22,6 +22,7 @@ SHM_HDR = struct.Struct("<4I5Q2I")      # magic, version, max_w, max_h, in_off, 
                                        # slot_stride, slots, reserved  (64 bytes, = NlxShmHeader)
 SLOT_SHIFT = 8                          # FRAME fmt bits 8..15 = slot
 assert MSG.size == 64
+MSG_MAGIC_BYTES = struct.pack("<I", MSG_MAGIC)   # the first four bytes of every message
 
 NGX_RESULTS = {
     0x1: "Success",

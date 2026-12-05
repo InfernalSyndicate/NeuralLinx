@@ -192,8 +192,8 @@ def wineserver_kill(build):
 def stop_process(proc, build, grace=5.0):
     if proc is None:
         return
-    deadline = time.time() + grace
-    while proc.poll() is None and time.time() < deadline:
+    deadline = time.monotonic() + grace
+    while proc.poll() is None and time.monotonic() < deadline:
         time.sleep(0.1)
     if proc.poll() is None:
         try:

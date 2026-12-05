@@ -84,10 +84,10 @@ class Helper:
     # -- low level
     def _read_exact(self, n, timeout):
         buf = bytearray()
-        deadline = time.time() + timeout
+        deadline = time.monotonic() + timeout
         fd = self.proc.stdout.fileno()
         while len(buf) < n:
-            left = deadline - time.time()
+            left = deadline - time.monotonic()
             if left <= 0:
                 raise HelperError("helper did not answer within %.0f s" % timeout)
             r, _, _ = select.select([fd], [], [], min(left, 0.5))
@@ -104,15 +104,15 @@ class Helper:
     def _sync(self, timeout):
         """Skip anything a launcher printed on stdout before the helper's marker."""
         window = b""
-        deadline = time.time() + timeout
+        deadline = time.monotonic() + timeout
         while True:
-            window = (window + self._read_exact(1, max(0.1, deadline - time.time())))[-len(wire.SYNC):]
+            window = (window + self._read_exact(1, max(0.1, deadline - time.monotonic())))[-len(wire.SYNC):]
             if window == wire.SYNC:
                 return
 
     def _read_msg(self, timeout):
         """One 64-byte message. Anything before a message's magic (stray text on stdout) is skipped and logged."""
-        magic = wire.MSG.pack(wire.MSG_MAGIC, *([0] * 7), *([0.0] * 8))[:4]
+        magic = wire.MSG_MAGIC_BYTES
         head = self._read_exact(4, timeout)
         skipped = b""
         while head != magic:
