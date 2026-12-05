@@ -32,8 +32,7 @@ neural pass runs in a small Windows helper under Proton, and everything else is 
 - **Global hotkeys**, screenshots, on-screen fps counter, NR frame-rate limit
 - **Safety nets**: a watchdog hides a frozen overlay, and feedback-loop detection stops
   NR if the overlay ever captures itself
-- **Profiles for other setups**: Hyprland, GNOME, wlroots, gamescope, Steam Deck-style
-  Game Mode (planned). See [docs/FORKING.md](docs/FORKING.md)
+- **Profiles for other setups**: Hyprland, GNOME, wlroots, gamescope. See [docs/FORKING.md](docs/FORKING.md)
 
 ## Requirements
 
