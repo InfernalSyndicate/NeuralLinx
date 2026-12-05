@@ -1,0 +1,26 @@
+{
+  "name": "Sway / river / other wlroots",
+  "priority": 30,
+  "status": "limited",
+  "match": {
+    "desktop": [
+      "sway",
+      "wlroots",
+      "river",
+      "Wayfire"
+    ]
+  },
+  "capture": {
+    "backend": "portal",
+    "source": "monitor",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "window",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "xdg-desktop-portal-wlr captures whole outputs only, so an overlay on the same output would capture itself. Output goes to a window: move it to a second monitor, or set presenter.kind to layer-shell with presenter.monitor naming the OTHER output."
+}

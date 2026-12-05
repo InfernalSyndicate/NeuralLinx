@@ -1,0 +1,26 @@
+{
+  "name": "KDE Plasma (Wayland) - whole screen",
+  "priority": 50,
+  "status": "primary",
+  "match": {
+    "desktop": [
+      "KDE"
+    ],
+    "session_type": "wayland"
+  },
+  "capture": {
+    "backend": "portal",
+    "source": "monitor",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "layer-shell",
+    "monitor": "auto",
+    "excluded_from_capture": true,
+    "exclude_method": "kwin-script"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "Processes the whole monitor you pick, like NeuralScreen. The overlay is a layer-shell surface, which stays above fullscreen games; NeuralLinx hides it from the capture with a small KWin script it loads while running (Plasma 6.6+, Window.excludeFromCapture)."
+}

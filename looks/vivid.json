@@ -1,0 +1,32 @@
+{
+  "name": "Vivid",
+  "order": 4,
+  "preset": 0,
+  "description": "Three passes, strong tone and structure. Costs more GPU time.",
+  "passes": [
+    {
+      "intensity": 1.0,
+      "local_tone": 0.6,
+      "local_structure": 0.9,
+      "skin_structure": -1.0,
+      "style": 0,
+      "automask": true
+    },
+    {
+      "intensity": 1.0,
+      "local_tone": 0.6,
+      "local_structure": 0.9,
+      "skin_structure": -1.0,
+      "style": 0,
+      "automask": true
+    },
+    {
+      "intensity": 1.0,
+      "local_tone": 0.6,
+      "local_structure": 0.9,
+      "skin_structure": -1.0,
+      "style": 0,
+      "automask": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "KDE Plasma - whole screen via window rule (fallback)",
+  "priority": 0,
+  "status": "fallback",
+  "match": {},
+  "capture": {
+    "backend": "portal",
+    "source": "monitor",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "fullscreen-window",
+    "monitor": "auto",
+    "click_through": true,
+    "excluded_from_capture": true
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "Fullscreen click-through window + the imported KWin rule. Fullscreen games stack ABOVE it, so use borderless-windowed games. Run with: neurallinx run --profile kde-plasma-windowrule"
+}

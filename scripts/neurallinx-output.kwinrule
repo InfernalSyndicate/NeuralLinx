@@ -1,0 +1,17 @@
+[NeuralLinx output]
+Description=NeuralLinx output: hide from screencast, keep above, no focus
+title=NeuralLinx output
+titlematch=1
+types=1
+excludefromcapture=true
+excludefromcapturerule=2
+above=true
+aboverule=2
+acceptfocus=false
+acceptfocusrule=2
+skiptaskbar=true
+skiptaskbarrule=2
+skippager=true
+skippagerrule=2
+skipswitcher=true
+skipswitcherrule=2

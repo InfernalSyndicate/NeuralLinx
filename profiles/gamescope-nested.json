@@ -1,0 +1,18 @@
+{
+  "name": "Game inside gamescope (nested on a desktop)",
+  "priority": 0,
+  "status": "fork path",
+  "match": {},
+  "capture": {
+    "backend": "pipewire-node",
+    "target": "gamescope"
+  },
+  "presenter": {
+    "kind": "layer-shell",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "Start the game with gamescope (e.g. Steam launch option: gamescope -f -W 2560 -H 1440 -- %command%). gamescope publishes its picture as the PipeWire node 'gamescope', so no portal dialog is needed and only the game is captured. Choose with: neurallinx run --profile gamescope-nested"
+}

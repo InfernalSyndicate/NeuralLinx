@@ -1,0 +1,23 @@
+{
+  "name": "Hyprland",
+  "priority": 50,
+  "status": "expected to work",
+  "match": {
+    "desktop": [
+      "Hyprland"
+    ]
+  },
+  "capture": {
+    "backend": "portal",
+    "source": "window",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "layer-shell",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "xdg-desktop-portal-hyprland supports window capture. Same flow as KDE."
+}

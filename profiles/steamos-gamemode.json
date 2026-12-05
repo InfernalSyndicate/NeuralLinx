@@ -1,0 +1,22 @@
+{
+  "name": "SteamOS / Bazzite / ChimeraOS Game Mode (gamescope session)",
+  "priority": 60,
+  "status": "planned",
+  "match": {
+    "env_set": [
+      "GAMESCOPE_WAYLAND_DISPLAY"
+    ]
+  },
+  "capture": {
+    "backend": "pipewire-node",
+    "target": "gamescope"
+  },
+  "presenter": {
+    "kind": "gamescope-overlay",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "umu"
+  },
+  "notes": "Capture works the same as gamescope-nested. Presenting needs a gamescope external overlay (an X11 window with the GAMESCOPE_EXTERNAL_OVERLAY property, as MangoHud's mangoapp uses) - not implemented yet; see docs/FORKING.md."
+}

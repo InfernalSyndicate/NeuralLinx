@@ -1,0 +1,23 @@
+{
+  "name": "GNOME (Wayland)",
+  "priority": 40,
+  "status": "limited",
+  "match": {
+    "desktop": [
+      "GNOME"
+    ]
+  },
+  "capture": {
+    "backend": "portal",
+    "source": "window",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "fullscreen-window",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "Mutter has no layer-shell, so there is no click-through overlay: the output is a fullscreen window. Put it on a second monitor and play on the first, or play with a controller."
+}

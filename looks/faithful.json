@@ -1,0 +1,24 @@
+{
+  "name": "Faithful",
+  "order": 1,
+  "preset": 0,
+  "description": "Close to the source: clearer materials and lighting without changing the art style.",
+  "passes": [
+    {
+      "intensity": 0.6,
+      "local_tone": 0.2,
+      "local_structure": 0.6,
+      "skin_structure": -1.0,
+      "style": 2,
+      "automask": true
+    },
+    {
+      "intensity": 0.6,
+      "local_tone": 0.2,
+      "local_structure": 0.6,
+      "skin_structure": -1.0,
+      "style": 2,
+      "automask": true
+    }
+  ]
+}

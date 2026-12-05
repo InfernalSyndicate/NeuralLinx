@@ -1,0 +1,24 @@
+{
+  "name": "Cinematic",
+  "order": 3,
+  "preset": 0,
+  "description": "Stronger local tone and contrast, softer structure; the runtime's Cinematic style.",
+  "passes": [
+    {
+      "intensity": 0.8,
+      "local_tone": 0.5,
+      "local_structure": 0.55,
+      "skin_structure": -1.0,
+      "style": 1,
+      "automask": true
+    },
+    {
+      "intensity": 0.8,
+      "local_tone": 0.5,
+      "local_structure": 0.55,
+      "skin_structure": -1.0,
+      "style": 1,
+      "automask": true
+    }
+  ]
+}

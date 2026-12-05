@@ -1,0 +1,11 @@
+# NVIDIA's proprietary runtimes: never commit or publish
+payload/**/*.dll
+helper/build/
+__pycache__/
+*.pyc
+probe-report.txt
+payload/SHA256SUMS
+*.zip
+logs/
+scripts/steam-*.sh
+profiles/kde-plasma-screen.json

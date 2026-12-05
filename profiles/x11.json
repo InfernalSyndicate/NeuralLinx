@@ -1,0 +1,21 @@
+{
+  "name": "X11 session",
+  "priority": 20,
+  "status": "experimental",
+  "match": {
+    "session_type": "x11"
+  },
+  "capture": {
+    "backend": "portal",
+    "source": "window",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "fullscreen-window",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "Needs a desktop portal with ScreenCast on X11 (KDE has one). GTK4 cannot keep a window above others on X11, so this is a viewing mode."
+}

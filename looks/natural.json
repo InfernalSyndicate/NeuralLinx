@@ -1,0 +1,25 @@
+{
+  "name": "Natural (baseline)",
+  "order": 0,
+  "preset": 0,
+  "description": "The baseline: the RenoDX DLSS5 add-on settings DLSS 5 Deploy runs in Hogwarts Legacy (Natural style, intensity 1.0, local tone 0.43, structure 1.0, 2 passes). Tweak from here.",
+  "source": "Hogwarts Legacy ReShade.ini [RenoDX.DLSS5]: NRPreset=0 NRPasses=2 NRStyle=0 NRIntensity=1 NRLocalTone=0.43 NRLocalStructure=1 NRSkinStructure=-1 NRAutoMask=1 NRPass2FollowPass1=1 NRResolutionScale=1",
+  "passes": [
+    {
+      "intensity": 1.0,
+      "local_tone": 0.43,
+      "local_structure": 1.0,
+      "skin_structure": -1.0,
+      "style": 0,
+      "automask": true
+    },
+    {
+      "intensity": 1.0,
+      "local_tone": 0.43,
+      "local_structure": 1.0,
+      "skin_structure": -1.0,
+      "style": 0,
+      "automask": true
+    }
+  ]
+}

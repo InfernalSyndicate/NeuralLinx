@@ -1,0 +1,19 @@
+{
+  "name": "KDE Plasma - one window",
+  "priority": 0,
+  "status": "primary",
+  "match": {},
+  "capture": {
+    "backend": "portal",
+    "source": "window",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "layer-shell",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "Captures one window. The overlay goes on the first monitor unless presenter.monitor names the game's monitor (e.g. DP-2). Run with: neurallinx run --profile kde-plasma-window"
+}

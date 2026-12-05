@@ -1,0 +1,24 @@
+{
+  "name": "niri / COSMIC",
+  "priority": 40,
+  "status": "expected to work",
+  "match": {
+    "desktop": [
+      "niri",
+      "COSMIC"
+    ]
+  },
+  "capture": {
+    "backend": "portal",
+    "source": "window",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "layer-shell",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "Both support layer-shell; window capture depends on the portal backend in use."
+}

@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends mingw-w64 python3-numpy
+
+      - name: Build the NR helper (MinGW)
+        run: bash helper/build.sh
+
+      - name: Unit tests (no GPU, no Proton, no GTK needed)
+        env:
+          NEURALLINX_DATA: ${{ runner.temp }}/nlx-data
+          NEURALLINX_CONFIG: ${{ runner.temp }}/nlx-config
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Shell scripts parse
+        run: for f in setup.sh neurallinx.sh helper/build.sh scripts/*.sh; do bash -n "$f"; done
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nlx_nr.exe
+          path: helper/build/nlx_nr.exe

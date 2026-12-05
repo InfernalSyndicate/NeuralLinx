@@ -1,0 +1,21 @@
+{
+  "name": "Other Wayland desktop",
+  "priority": 1,
+  "status": "fallback",
+  "match": {
+    "session_type": "wayland"
+  },
+  "capture": {
+    "backend": "portal",
+    "source": "window",
+    "cursor": "hidden"
+  },
+  "presenter": {
+    "kind": "auto",
+    "monitor": "auto"
+  },
+  "launch": {
+    "mode": "proton"
+  },
+  "notes": "layer-shell overlay when the compositor offers it, otherwise a window."
+}
