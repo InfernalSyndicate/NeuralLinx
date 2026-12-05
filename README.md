@@ -68,8 +68,10 @@ bash scripts/find-runtime.sh        # scans Steam/Heroic/Lutris, imports the new
 ./neurallinx.sh selftest
 ```
 
-If nothing is found, import by hand or drop a file in — see
-**[docs/DLSS5-GAMES.md](docs/DLSS5-GAMES.md)** for which games ship it and the caveats:
+Four PC games ship it as of December 2026: **War Thunder** (free to play — the no-cost way to
+get it), **Hogwarts Legacy**, **Where Winds Meet** and **NBA 2K27**. If nothing is found, import
+by hand or drop a file in — see **[docs/DLSS5-GAMES.md](docs/DLSS5-GAMES.md)** for details and
+caveats:
 
 ```bash
 bash scripts/import-runtime.sh "/path/to/Game/.../nvngx_dlssnr.dll"

@@ -23,10 +23,16 @@ bash scripts/import-runtime.sh "/path/to/that/nvngx_dlssnr.dll"
 DLSS 5 neural rendering is new, so few titles carry this DLL yet. As of December 5, 2026, it is
 live in four PC games with official integrations:
 
+> **Don't own any of them? War Thunder is free to play.** Install it and you have a signed
+> copy at no cost — you only need its files, not to play it. On Linux, Steam installs War
+> Thunder's native Linux build by default and the DLL comes with the **Windows** build: force
+> Proton for it (Properties > Compatibility), let its launcher finish downloading, then run
+> `find-runtime.sh`.
+
 | Game | Runtime version | Signed? | Notes |
 |---|---|---|---|
+| **War Thunder** (free to play) | run the scanner to check | yes | "Eagle's Shadow" update, mid-Nov 2026. 3D-guided neural rendering; uses NVIDIA's Oct 2026 model. |
 | **Hogwarts Legacy** | 310.9.16.0 (~254 MB) | yes | Under `Engine/Plugins/Runtime/Nvidia/DLSS/.../Win64/`. Loads on driver 620. Official integration Nov 5, 2026. |
-| **War Thunder** | run the scanner to check | yes | "Eagle's Shadow" update, mid-Nov 2026. 3D-guided neural rendering; uses NVIDIA's Oct 2026 model. |
 | **Where Winds Meet** | run the scanner to check | yes | Official integration Nov 23, 2026. Needs Game Ready driver 621.24 or newer. |
 | **NBA 2K27** (early access) | 310.8.0.0 (~158 MB) | yes | The first public copy. On driver 620 this older build was **refused** at load — too old. |
 
