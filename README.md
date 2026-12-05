@@ -47,7 +47,7 @@ neural pass runs in a small Windows helper under Proton, and everything else is 
 ## Install
 
 ```bash
-git clone https://github.com/<you>/NeuralLinx.git
+git clone https://github.com/InfernalSyndicate/NeuralLinx.git
 cd NeuralLinx
 ./setup.sh --install --desktop   # installs missing packages (pacman), builds the helper, adds a menu entry
 ```
